@@ -1,0 +1,13 @@
+name: Feature Request
+description: Suggest a new feature
+title: "[FEATURE] "
+labels: ["enhancement"]
+
+body:
+  - type: textarea
+    attributes:
+      label: Feature Description
+
+  - type: textarea
+    attributes:
+      label: Why is this needed?

@@ -1,0 +1,18 @@
+name: Bug Report
+description: Report a bug
+title: "[BUG] "
+labels: ["bug"]
+
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Clearly explain the issue.
+
+  - type: textarea
+    attributes:
+      label: Steps to Reproduce
+
+  - type: textarea
+    attributes:
+      label: Expected Behavior
